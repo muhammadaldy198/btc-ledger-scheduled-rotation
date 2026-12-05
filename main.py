@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Step counts advance deterministically so repeated runs stay reproducible.
 """Scheduled rotation bot for ETH, SOL, and RAY candles.
 
 Reads one JSON candle per line from stdin and writes exactly one JSON
